@@ -268,13 +268,6 @@
       "publishedOn": "2026-12-16"
     },
     {
-      "id": "kashmir-best-time",
-      "category": "india",
-      "keyword": "best time to visit kashmir",
-      "angle": "Month-by-month: snow, tulips, summer meadows, autumn colours; what is open when; crowd and price seasons.",
-      "status": "todo"
-    },
-    {
       "id": "nepal-tour-cost-from-india",
       "category": "nepal",
       "keyword": "nepal tour package cost from india",
@@ -343,6 +336,18 @@
       "lastFailure": {
         "date": "2026-10-05",
         "reason": "Still had critical problems after 4 rounds of corrections: Live flight data (ixigo) shows a daily non-stop IndiGo Lucknow–Kochi flight (~4h25m, from ₹16,345), contradicting the claim that no direct flight exists from Lucknow. This false claim is repeated five times across the article (KEY FACTS, QUICK ANSWER, body text, and 'In short' summary). | Live ixigo data for October 2026 shows Gorakhpur–Kochi fares ranging from about ₹11,918 to ₹18,659, meaning the stated floor of ₹8,500 understates real"
+      }
+    },
+    {
+      "id": "kashmir-best-time",
+      "category": "india",
+      "keyword": "best time to visit kashmir",
+      "angle": "Month-by-month: snow, tulips, summer meadows, autumn colours; what is open when; crowd and price seasons.",
+      "status": "todo",
+      "attempts": 1,
+      "lastFailure": {
+        "date": "2026-12-17",
+        "reason": "Draft still failed the rule checks after 4 rounds: Fewer than 2 sources."
       }
     }
   ]
