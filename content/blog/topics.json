@@ -329,12 +329,14 @@
       "category": "international",
       "keyword": "things to do in bali",
       "angle": "Ubud rice terraces and temples, Uluwatu cliffs and the kecak dance, Nusa Penida day trip, beaches by mood, food to try, how to split nights between areas.",
-      "status": "todo",
+      "status": "published",
       "attempts": 1,
       "lastFailure": {
         "date": "2026-10-03",
         "reason": "Still had critical problems after 2 rounds of corrections: Incorrect launch date for the mandatory nationwide 'All Indonesia' arrival registration system. The official mandatory launch was 1 October 2025, not September 2025 (September saw only limited trial phases at select airports)."
-      }
+      },
+      "slug": "things-to-do-in-bali",
+      "publishedOn": "2026-12-23"
     },
     {
       "id": "kerala-itinerary-7-days",
