@@ -345,12 +345,14 @@
       "category": "india",
       "keyword": "kerala itinerary 7 days",
       "angle": "Kochi-Munnar-Thekkady-Alleppey day-by-day, houseboat tips, best season, how to reach from north India.",
-      "status": "todo",
+      "status": "published",
       "attempts": 1,
       "lastFailure": {
         "date": "2026-10-05",
         "reason": "Still had critical problems after 4 rounds of corrections: Live flight data (ixigo) shows a daily non-stop IndiGo Lucknow–Kochi flight (~4h25m, from ₹16,345), contradicting the claim that no direct flight exists from Lucknow. This false claim is repeated five times across the article (KEY FACTS, QUICK ANSWER, body text, and 'In short' summary). | Live ixigo data for October 2026 shows Gorakhpur–Kochi fares ranging from about ₹11,918 to ₹18,659, meaning the stated floor of ₹8,500 understates real"
-      }
+      },
+      "slug": "kerala-itinerary-7-days-kochi-munnar-alleppey",
+      "publishedOn": "2026-12-25"
     },
     {
       "id": "kashmir-best-time",
