@@ -359,12 +359,14 @@
       "category": "india",
       "keyword": "best time to visit kashmir",
       "angle": "Month-by-month: snow, tulips, summer meadows, autumn colours; what is open when; crowd and price seasons.",
-      "status": "todo",
+      "status": "published",
       "attempts": 1,
       "lastFailure": {
         "date": "2026-12-17",
         "reason": "Draft still failed the rule checks after 4 rounds: Fewer than 2 sources."
-      }
+      },
+      "slug": "best-time-to-visit-kashmir-month-by-month",
+      "publishedOn": "2026-12-26"
     }
   ]
 }
