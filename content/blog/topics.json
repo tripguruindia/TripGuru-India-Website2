@@ -367,6 +367,104 @@
       },
       "slug": "best-time-to-visit-kashmir-month-by-month",
       "publishedOn": "2026-12-26"
+    },
+    {
+      "id": "poon-hill-trek-itinerary",
+      "category": "nepal",
+      "keyword": "Poon Hill Ghorepani trek from Pokhara 4-5 day itinerary",
+      "angle": "Easy first-timer trek timed for the March-April rhododendron bloom, with a day-by-day plan from Pokhara.",
+      "status": "published",
+      "addedBy": "blog-agent",
+      "slug": "poon-hill-ghorepani-trek-pokhara-4-5-day-itinerary",
+      "publishedOn": "2026-12-27"
+    },
+    {
+      "id": "janakpur-dham-trip-from-india",
+      "category": "nepal",
+      "keyword": "Janakpur Dham trip from India",
+      "angle": "Religious-circuit guide to Janaki Mandir, Ram Navami and Mithila culture, aimed at travelers from Bihar and eastern UP, with Holi and Ram Navami crowds in March-April.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "kathmandu-valley-day-trips",
+      "category": "nepal",
+      "keyword": "Kathmandu Valley day trips Bhaktapur Patan Nagarkot Changu Narayan",
+      "angle": "Covers only places outside Kathmandu city: heritage towns and sunrise viewpoints, so it doesn't overlap with the general places-to-visit post.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "tansen-palpa-stopover",
+      "category": "nepal",
+      "keyword": "Tansen Palpa travel guide",
+      "angle": "Lesser-known hill-town stop between Sunauli and Pokhara, with its old bazaar, Dhaka topi weaving and Himalaya views, for road travelers from Gorakhpur.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "istanbul-cappadocia-itinerary-from-india",
+      "category": "international",
+      "keyword": "Istanbul Cappadocia itinerary from India 7 days",
+      "angle": "A 7-8 day spring itinerary covering hot-air balloons, the old city and food.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "angkor-wat-siem-reap-itinerary",
+      "category": "international",
+      "keyword": "Angkor Wat Siem Reap 4 day itinerary",
+      "angle": "Short, affordable dry-season trip covering temple sunrise, Tonlé Sap and local food.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "south-korea-cherry-blossom-itinerary",
+      "category": "international",
+      "keyword": "South Korea cherry blossom itinerary Seoul Busan Jeju",
+      "angle": "Route through Seoul, Busan and Jeju for the late March to April bloom, with K-culture and food. Publish early.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "georgia-trip-from-india",
+      "category": "international",
+      "keyword": "Georgia trip from India Tbilisi Kazbegi Kakheti",
+      "angle": "Budget-friendly, Europe-style trip covering mountain drives, wine country and Tbilisi's old town.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "rann-of-kutch-dholavira-itinerary",
+      "category": "india",
+      "keyword": "Rann of Kutch Dholavira itinerary",
+      "angle": "White desert, Rann Utsav, Bhuj and Mandvi, with best-time advice. Publish early because the festival runs through winter.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "hampi-badami-aihole-itinerary",
+      "category": "india",
+      "keyword": "Hampi Badami Aihole 4 day itinerary",
+      "angle": "Heritage itinerary for winter and early spring covering ruins, sunsets and bouldering.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "sikkim-itinerary-gangtok-lachung-pelling",
+      "category": "india",
+      "keyword": "Sikkim itinerary Gangtok Lachung Yumthang Pelling",
+      "angle": "Covers Yumthang's March-April blooms, Nathula, Tsomgo Lake and a Darjeeling add-on.",
+      "status": "todo",
+      "addedBy": "blog-agent"
+    },
+    {
+      "id": "mathura-vrindavan-holi-guide",
+      "category": "india",
+      "keyword": "Mathura Vrindavan Holi guide Barsana Lathmar",
+      "angle": "Holi is around 22 March 2027, so publish by February. Covers Lathmar Holi, temples and where to stay, with Gorakhpur as a starting point.",
+      "status": "todo",
+      "addedBy": "blog-agent"
     }
   ]
 }
