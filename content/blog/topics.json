@@ -407,8 +407,10 @@
       "category": "international",
       "keyword": "Istanbul Cappadocia itinerary from India 7 days",
       "angle": "A 7-8 day spring itinerary covering hot-air balloons, the old city and food.",
-      "status": "todo",
-      "addedBy": "blog-agent"
+      "status": "published",
+      "addedBy": "blog-agent",
+      "slug": "istanbul-cappadocia-itinerary-from-india-7-days",
+      "publishedOn": "2026-12-28"
     },
     {
       "id": "angkor-wat-siem-reap-itinerary",
