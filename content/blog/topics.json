@@ -383,8 +383,10 @@
       "category": "nepal",
       "keyword": "Janakpur Dham trip from India",
       "angle": "Religious-circuit guide to Janaki Mandir, Ram Navami and Mithila culture, aimed at travelers from Bihar and eastern UP, with Holi and Ram Navami crowds in March-April.",
-      "status": "todo",
-      "addedBy": "blog-agent"
+      "status": "published",
+      "addedBy": "blog-agent",
+      "slug": "janakpur-dham-trip-from-india",
+      "publishedOn": "2026-12-29"
     },
     {
       "id": "kathmandu-valley-day-trips",
