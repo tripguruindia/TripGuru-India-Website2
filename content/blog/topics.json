@@ -419,8 +419,10 @@
       "category": "international",
       "keyword": "Angkor Wat Siem Reap 4 day itinerary",
       "angle": "Short, affordable dry-season trip covering temple sunrise, Tonlé Sap and local food.",
-      "status": "todo",
-      "addedBy": "blog-agent"
+      "status": "published",
+      "addedBy": "blog-agent",
+      "slug": "angkor-wat-siem-reap-4-day-itinerary",
+      "publishedOn": "2026-12-30"
     },
     {
       "id": "south-korea-cherry-blossom-itinerary",
