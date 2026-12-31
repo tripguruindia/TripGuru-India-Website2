@@ -1,5 +1,5 @@
 {
-  "_readme": "The Writer takes the first topic below whose status is 'todo', rotating categories. Add a topic by copying a line: id (short, unique), category (nepal | international | india), keyword (what people type into Google), angle (what the article should cover). The agent sets status to 'published' or 'rejected' itself. When every topic is used, it researches and adds new ones on its own.",
+  "_readme": "The Writer takes the first topic below whose status is 'todo', alternating between local topics (\"local\": true — Nepal, Gorakhpur, UP) and the rest, and rotating categories. Add a topic by copying a line: id (short, unique), category (nepal | international | india), keyword (what people type into Google), angle (what the article should cover). The agent sets status to 'published' or 'rejected' itself. When every topic is used, it researches and adds new ones on its own.",
   "topics": [
     {
       "id": "kathmandu-places-to-visit",
@@ -8,7 +8,8 @@
       "angle": "The three Durbar Squares (Kathmandu, Patan, Bhaktapur), Pashupatinath, Boudhanath, Swayambhunath, Thamel and Asan bazaar, what each feels like, how to fit them into 2-3 days.",
       "status": "published",
       "slug": "places-to-visit-in-kathmandu",
-      "publishedOn": "2026-10-09"
+      "publishedOn": "2026-10-09",
+      "local": true
     },
     {
       "id": "phuket-vs-krabi",
@@ -40,7 +41,8 @@
         "reason": "Still had critical problems after 2 rounds of corrections: The specific closure dates (25–27 September, implying a two-day closure) contradict the cited source reporting, which shows the Narayangadh–Muglin landslide occurred and was cleared on the same day (27 September, ~7:55am–12:15pm). No source confirms a closure beginning 25 September on this section. This is a concrete, checkable factual date error presented as fact."
       },
       "slug": "gorakhpur-to-nepal-by-road",
-      "publishedOn": "2026-10-12"
+      "publishedOn": "2026-10-12",
+      "local": true
     },
     {
       "id": "vietnam-trip-from-india",
@@ -67,7 +69,8 @@
       "angle": "Jeep vs canoe vs walking safari, where to stay, season, how to combine with Kathmandu and Pokhara.",
       "status": "published",
       "slug": "chitwan-national-park-safari",
-      "publishedOn": "2026-10-16"
+      "publishedOn": "2026-10-16",
+      "local": true
     },
     {
       "id": "dubai-things-to-do",
@@ -85,7 +88,8 @@
       "angle": "Spiritual circuit itinerary, distances, darshan tips, best time, from Gorakhpur and Delhi.",
       "status": "published",
       "slug": "varanasi-ayodhya-prayagraj-tour",
-      "publishedOn": "2026-11-15"
+      "publishedOn": "2026-11-15",
+      "local": true
     },
     {
       "id": "bandipur-nepal",
@@ -94,7 +98,8 @@
       "angle": "The preserved Newar hill town between Kathmandu and Pokhara: old bazaar, Tundikhel viewpoint, Siddha cave, sunrise over the Himalaya, how to add a night on the road trip.",
       "status": "published",
       "slug": "bandipur-nepal-old-bazaar-sunrise-cave",
-      "publishedOn": "2026-11-16"
+      "publishedOn": "2026-11-16",
+      "local": true
     },
     {
       "id": "sri-lanka-itinerary",
@@ -121,7 +126,8 @@
       "angle": "5, 6 and 7 day versions with day-by-day plans, road vs flight between the cities, what to skip.",
       "status": "published",
       "slug": "kathmandu-pokhara-itinerary-5-6-7-days",
-      "publishedOn": "2026-11-20"
+      "publishedOn": "2026-11-20",
+      "local": true
     },
     {
       "id": "thailand-visa-for-indians",
@@ -148,7 +154,8 @@
       "angle": "Momo, dal bhat, Newari khaja set, thakali thali, sel roti, juju dhau in Bhaktapur; where to try them in Kathmandu and Pokhara; vegetarian options for Indian travellers.",
       "status": "published",
       "slug": "nepali-food-to-try-momo-dal-bhat-newari",
-      "publishedOn": "2026-11-23"
+      "publishedOn": "2026-11-23",
+      "local": true
     },
     {
       "id": "singapore-malaysia-trip-plan",
@@ -175,7 +182,8 @@
       "angle": "Getting there from Gorakhpur via Sunauli, what to see, how long to spend, combining with Pokhara.",
       "status": "published",
       "slug": "lumbini-visit-from-india-gorakhpur-sunauli",
-      "publishedOn": "2026-11-26"
+      "publishedOn": "2026-11-26",
+      "local": true
     },
     {
       "id": "bhutan-from-india",
@@ -202,7 +210,8 @@
       "angle": "Pilgrimage plan: Pashupatinath darshan, getting to Muktinath by road or via Jomsom flight, altitude, best months, senior-citizen tips.",
       "status": "published",
       "slug": "pashupatinath-muktinath-yatra-plan",
-      "publishedOn": "2026-11-29"
+      "publishedOn": "2026-11-29",
+      "local": true
     },
     {
       "id": "maldives-on-budget",
@@ -229,7 +238,8 @@
       "angle": "Month-by-month for sightseeing, trekking, Chitwan and pilgrimage; monsoon realities; festivals like Dashain and Tihar.",
       "status": "published",
       "slug": "best-time-to-visit-nepal",
-      "publishedOn": "2026-12-03"
+      "publishedOn": "2026-12-03",
+      "local": true
     },
     {
       "id": "japan-visa-for-indians",
@@ -256,7 +266,8 @@
       "angle": "Accepted IDs for adults and children, by road vs by air, vehicle permits for Indian cars, currency rules for INR notes.",
       "status": "published",
       "slug": "documents-required-for-nepal-travel-for-indians",
-      "publishedOn": "2026-12-15"
+      "publishedOn": "2026-12-15",
+      "local": true
     },
     {
       "id": "bali-trip-cost-from-india",
@@ -274,7 +285,8 @@
       "angle": "What a Kathmandu-Pokhara trip costs per person for 5-7 days by road and by air, what changes the price, what is usually included.",
       "status": "published",
       "slug": "nepal-tour-package-cost-from-india",
-      "publishedOn": "2026-12-18"
+      "publishedOn": "2026-12-18",
+      "local": true
     },
     {
       "id": "dubai-visa-for-indians",
@@ -292,7 +304,8 @@
       "angle": "Which INR notes are accepted, exchange rate, UPI and cards in Nepal, how much cash to carry.",
       "status": "published",
       "slug": "indian-currency-in-nepal-notes-rate-upi",
-      "publishedOn": "2026-12-20"
+      "publishedOn": "2026-12-20",
+      "local": true
     },
     {
       "id": "europe-schengen-visa-indians",
@@ -310,7 +323,8 @@
       "angle": "Bhansar vehicle permit, documents, daily charges, which borders, driving tips and routes.",
       "status": "published",
       "slug": "taking-indian-car-to-nepal-bhansar-permit",
-      "publishedOn": "2026-12-22"
+      "publishedOn": "2026-12-22",
+      "local": true
     },
     {
       "id": "pokhara-things-to-do",
@@ -324,7 +338,8 @@
         "reason": "Still had critical problems after 2 rounds of corrections: The article's own cited source (Holidify) states Mahendra Cave hours are 10am–4pm and closed on Tuesdays, which is corroborated by other sources. The draft's '9am–6pm' figure omits a weekly closure day entirely, risking travellers arriving to a shut gate. | Research suggests India's MEA may have issued (and possibly not formally withdrawn) a travel advisory urging Indians to defer travel to Nepal amid unrest. The editorial rules require "
       },
       "slug": "things-to-do-in-pokhara",
-      "publishedOn": "2026-12-24"
+      "publishedOn": "2026-12-24",
+      "local": true
     },
     {
       "id": "bali-things-to-do",
@@ -376,7 +391,8 @@
       "status": "published",
       "addedBy": "blog-agent",
       "slug": "poon-hill-ghorepani-trek-pokhara-4-5-day-itinerary",
-      "publishedOn": "2026-12-27"
+      "publishedOn": "2026-12-27",
+      "local": true
     },
     {
       "id": "janakpur-dham-trip-from-india",
@@ -386,23 +402,8 @@
       "status": "published",
       "addedBy": "blog-agent",
       "slug": "janakpur-dham-trip-from-india",
-      "publishedOn": "2026-12-29"
-    },
-    {
-      "id": "kathmandu-valley-day-trips",
-      "category": "nepal",
-      "keyword": "Kathmandu Valley day trips Bhaktapur Patan Nagarkot Changu Narayan",
-      "angle": "Covers only places outside Kathmandu city: heritage towns and sunrise viewpoints, so it doesn't overlap with the general places-to-visit post.",
-      "status": "todo",
-      "addedBy": "blog-agent"
-    },
-    {
-      "id": "tansen-palpa-stopover",
-      "category": "nepal",
-      "keyword": "Tansen Palpa travel guide",
-      "angle": "Lesser-known hill-town stop between Sunauli and Pokhara, with its old bazaar, Dhaka topi weaving and Himalaya views, for road travelers from Gorakhpur.",
-      "status": "todo",
-      "addedBy": "blog-agent"
+      "publishedOn": "2026-12-29",
+      "local": true
     },
     {
       "id": "istanbul-cappadocia-itinerary-from-india",
@@ -423,6 +424,105 @@
       "addedBy": "blog-agent",
       "slug": "angkor-wat-siem-reap-4-day-itinerary",
       "publishedOn": "2026-12-30"
+    },
+    {
+      "id": "kathmandu-valley-day-trips",
+      "category": "nepal",
+      "keyword": "Kathmandu Valley day trips Bhaktapur Patan Nagarkot Changu Narayan",
+      "angle": "Covers only places outside Kathmandu city: heritage towns and sunrise viewpoints, so it doesn't overlap with the general places-to-visit post.",
+      "status": "todo",
+      "addedBy": "blog-agent",
+      "local": true
+    },
+    {
+      "id": "tansen-palpa-stopover",
+      "category": "nepal",
+      "keyword": "Tansen Palpa travel guide",
+      "angle": "Lesser-known hill-town stop between Sunauli and Pokhara, with its old bazaar, Dhaka topi weaving and Himalaya views, for road travelers from Gorakhpur.",
+      "status": "todo",
+      "addedBy": "blog-agent",
+      "local": true
+    },
+    {
+      "id": "mathura-vrindavan-holi-guide",
+      "category": "india",
+      "keyword": "Mathura Vrindavan Holi guide Barsana Lathmar",
+      "angle": "Holi is around 22 March 2027, so publish by February. Covers Lathmar Holi, temples and where to stay, with Gorakhpur as a starting point.",
+      "status": "todo",
+      "addedBy": "blog-agent",
+      "local": true
+    },
+    {
+      "id": "sunauli-border-crossing",
+      "category": "nepal",
+      "keyword": "sunauli border crossing for Indians",
+      "angle": "Walking through the crossing itself: what happens on each side, ID to carry, money, where to get onward transport, what Bhairahawa offers. Not a repeat of the Gorakhpur road article.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "gorakhpur-places-to-visit",
+      "category": "india",
+      "keyword": "places to visit in gorakhpur",
+      "angle": "Gorakhnath Temple, Ramgarh Tal, Gita Press, old bazaars and food; a one or two day plan, useful before heading to Nepal.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "nepal-tour-from-lucknow",
+      "category": "nepal",
+      "keyword": "nepal tour from lucknow by road",
+      "angle": "Route choices from Lucknow, sensible 4 to 7 day plans, where to break the journey.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "kushinagar-buddhist-trip",
+      "category": "india",
+      "keyword": "kushinagar tour from gorakhpur",
+      "angle": "Mahaparinirvana Temple, Ramabhar Stupa, the monasteries, and how to join it with Lumbini.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "raxaul-birgunj-to-kathmandu",
+      "category": "nepal",
+      "keyword": "raxaul birgunj to kathmandu chitwan",
+      "angle": "Entering Nepal from Bihar side: the crossing, the choice of road to Chitwan or Kathmandu, what to see on the way.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "nepal-tour-from-varanasi",
+      "category": "nepal",
+      "keyword": "nepal tour from varanasi by road",
+      "angle": "Joining a Kashi trip with Lumbini, Pokhara and Kathmandu; suggested day plans.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "naimisharanya-chitrakoot",
+      "category": "india",
+      "keyword": "naimisharanya chitrakoot yatra",
+      "angle": "Two Uttar Pradesh pilgrimage towns: what to see, how to plan, who each suits.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "nepal-family-pilgrimage",
+      "category": "nepal",
+      "keyword": "nepal yatra with elderly parents",
+      "angle": "Pashupatinath, Manakamana, Lumbini planned gently: walking, cable car, pace, what to pack.",
+      "status": "todo",
+      "local": true
+    },
+    {
+      "id": "dudhwa-national-park",
+      "category": "india",
+      "keyword": "dudhwa national park safari",
+      "angle": "The Terai forest of Uttar Pradesh: wildlife, season, safari, a two day plan.",
+      "status": "todo",
+      "local": true
     },
     {
       "id": "south-korea-cherry-blossom-itinerary",
@@ -461,14 +561,6 @@
       "category": "india",
       "keyword": "Sikkim itinerary Gangtok Lachung Yumthang Pelling",
       "angle": "Covers Yumthang's March-April blooms, Nathula, Tsomgo Lake and a Darjeeling add-on.",
-      "status": "todo",
-      "addedBy": "blog-agent"
-    },
-    {
-      "id": "mathura-vrindavan-holi-guide",
-      "category": "india",
-      "keyword": "Mathura Vrindavan Holi guide Barsana Lathmar",
-      "angle": "Holi is around 22 March 2027, so publish by February. Covers Lathmar Holi, temples and where to stay, with Gorakhpur as a starting point.",
       "status": "todo",
       "addedBy": "blog-agent"
     }

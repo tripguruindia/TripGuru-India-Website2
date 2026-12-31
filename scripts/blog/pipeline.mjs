@@ -82,12 +82,13 @@ export const TOPIC_LIST_SCHEMA = {
       items: {
         type: 'object',
         additionalProperties: false,
-        required: ['id', 'category', 'keyword', 'angle'],
+        required: ['id', 'category', 'keyword', 'angle', 'local'],
         properties: {
           id: { type: 'string' },
           category: { type: 'string', enum: Object.keys(CATEGORIES) },
           keyword: { type: 'string' },
           angle: { type: 'string' },
+          local: { type: 'boolean' },
         },
       },
     },
@@ -97,14 +98,18 @@ export const TOPIC_LIST_SCHEMA = {
 const HYPE = ['breathtaking', 'nestled', 'hidden gem', 'tapestry', 'embark on', 'unforgettable experience', 'a paradise', "traveler's paradise", 'look no further', 'in conclusion'];
 
 /**
- * Next topic: the first unused one, preferring a different category from the
- * last post so the blog does not run three Nepal articles in a row.
+ * Next topic. Local ones (Nepal, Gorakhpur, UP — where a Gorakhpur agency can
+ * realistically rank) alternate with the rest, so they are about half the blog.
+ * Within that, a different category from the last post is preferred.
  */
 export function pickTopic(topics, posts, { skipIds = [] } = {}) {
   const open = topics.filter((t) => (t.status || 'todo') === 'todo' && !skipIds.includes(t.id));
   if (!open.length) return null;
   const lastCategory = posts[0]?.category;
-  return open.find((t) => t.category !== lastCategory) || open[0];
+  const lastLocal = Boolean(posts[0]?.slug && topics.find((t) => t.slug === posts[0].slug)?.local);
+  const due = open.filter((t) => Boolean(t.local) !== lastLocal);
+  const pool = due.length ? due : open;
+  return pool.find((t) => t.category !== lastCategory) || pool[0];
 }
 
 /**
