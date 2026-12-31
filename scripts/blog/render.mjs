@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { Marked } from 'marked';
 import { BASE_URL, CATEGORIES, loadPosts, loadSiteData, wordCount } from './lib.mjs';
+import { pagesForPost } from './related.mjs';
 
 const GA_ID = 'G-QFVXF6FNGK';
 const AUTHOR = 'TripGuru Travel Desk';
@@ -292,6 +293,7 @@ function postPage({ post, posts, siteData }) {
   const relatedPosts = [...related, ...fill];
 
   const cta = post.cta || {};
+  const holidays = pagesForPost(post, siteData).filter((page) => page.path !== cta.path);
   const ctaLink = cta.path
     ? `<a class="btn ghost" href="${esc(cta.path)}">${esc(cta.label || 'See the package')}</a>`
     : '';
@@ -355,6 +357,7 @@ ${html}
 <h2>${esc(cta.heading || 'Want us to plan this trip for you?')}</h2>
 <p>${esc(cta.text || 'Tell us your dates, city and budget on WhatsApp — our Gorakhpur team replies with a day-by-day plan and a clear price.')}</p>
 <div class="row"><a class="btn wa" href="https://wa.me/${siteData.CONTACT_INFO.whatsapp.replace(/\D/g, '')}?text=${waText}" target="_blank" rel="noopener">Chat on WhatsApp</a>${ctaLink}</div>
+${holidays.length ? `<p style="margin:18px 0 0">See also: ${holidays.map((h) => `<a href="${h.path}">${esc(h.label)}</a>`).join(' · ')}</p>` : ''}
 </aside>
 ${faqs.length ? `<section class="faq"><h2 id="faq">Frequently asked questions</h2>${faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('\n')}</section>` : ''}
 ${sources.length ? `<section class="sources"><h2>Sources</h2><ol>${sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title || s.url)}</a></li>`).join('')}</ol><p>Rules, fees and timings change. We checked these facts on ${formatDate(post.updated)}; confirm visa and entry rules with the official source before you travel.</p></section>` : ''}

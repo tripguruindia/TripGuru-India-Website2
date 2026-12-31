@@ -4,6 +4,7 @@ import { CONTACT_INFO } from '../../constants';
 import { PackageLandingPageConfig } from '../../packageLandingPages';
 import { WhatsAppIcon } from '../common/Icons';
 import { Reviews } from '../sections/Reviews';
+import { RelatedGuides } from '../common/RelatedGuides';
 
 interface PackageLandingPageProps {
   config: PackageLandingPageConfig;
@@ -330,6 +331,10 @@ export const PackageLandingPage = ({ config }: PackageLandingPageProps) => {
           </div>
         </div>
       </section>
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <RelatedGuides path={config.path} />
+      </div>
 
       <Reviews />
 
