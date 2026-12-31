@@ -430,9 +430,11 @@
       "category": "nepal",
       "keyword": "Kathmandu Valley day trips Bhaktapur Patan Nagarkot Changu Narayan",
       "angle": "Covers only places outside Kathmandu city: heritage towns and sunrise viewpoints, so it doesn't overlap with the general places-to-visit post.",
-      "status": "todo",
+      "status": "published",
       "addedBy": "blog-agent",
-      "local": true
+      "local": true,
+      "slug": "kathmandu-valley-day-trips-bhaktapur-patan-nagarkot",
+      "publishedOn": "2026-12-31"
     },
     {
       "id": "tansen-palpa-stopover",
