@@ -118,6 +118,17 @@ console.log('\nChoosing the next topic');
   ok(pickTopic(topics, [], { skipIds: ['b', 'c'] }) === null, 'published and rejected topics are never repeated');
 }
 
+console.log('\nLocal topics alternate with the rest');
+{
+  const topics = [
+    { id: 'old', category: 'nepal', status: 'published', slug: 'old', local: true },
+    { id: 'far', category: 'international', status: 'todo' },
+    { id: 'near', category: 'nepal', status: 'todo', local: true },
+  ];
+  ok(pickTopic(topics, [{ category: 'nepal', slug: 'old' }]).id === 'far', 'after a local article comes a non-local one');
+  ok(pickTopic(topics, [{ category: 'india', slug: 'other' }]).id === 'near', 'after a non-local article comes a local one');
+}
+
 console.log('\nA failed topic is retried once, not lost');
 {
   const file = { topics: [

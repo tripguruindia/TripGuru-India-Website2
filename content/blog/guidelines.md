@@ -28,6 +28,11 @@ about exploring a place**: what to see and do, where to walk, what to eat,
 which viewpoint is worth the early start, a day trip most visitors miss, how a
 trip unfolds day by day, what the place feels like in each season.
 
+**About half the articles are local**: Nepal (especially from India by road),
+Gorakhpur and Uttar Pradesh. That is where TripGuru knows more than the big
+websites and can realistically rank. In those, write from the point of view of
+a traveller starting from Gorakhpur or UP where it is true and useful.
+
 **About one in four is purely practical** — visas, documents, currency, costs.
 Those matter for search and for trust, but they are not the heart of the blog.
 

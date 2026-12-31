@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, MapPin, Clock, Star, Sparkles, ArrowRight, Calendar, Info } from 'lucide-react';
 import { Destination } from '../../types';
+import { RelatedGuides } from '../common/RelatedGuides';
 
 interface DestinationDetailModalProps {
   destination: Destination | null;
@@ -163,6 +164,8 @@ export const DestinationDetailModal: React.FC<DestinationDetailModalProps> = ({
                     ))}
                   </div>
                 </div>
+
+                <RelatedGuides path={`/destinations/${destination.slug}`} />
 
                 {/* Must Do Section */}
                 <div className="relative overflow-hidden bg-gradient-to-br from-gold/10 to-transparent p-8 rounded-3xl border border-gold/20">
