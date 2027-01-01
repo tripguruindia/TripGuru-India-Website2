@@ -531,8 +531,10 @@
       "category": "international",
       "keyword": "South Korea cherry blossom itinerary Seoul Busan Jeju",
       "angle": "Route through Seoul, Busan and Jeju for the late March to April bloom, with K-culture and food. Publish early.",
-      "status": "todo",
-      "addedBy": "blog-agent"
+      "status": "published",
+      "addedBy": "blog-agent",
+      "slug": "south-korea-cherry-blossom-itinerary-seoul-busan-jeju",
+      "publishedOn": "2027-01-01"
     },
     {
       "id": "georgia-trip-from-india",
